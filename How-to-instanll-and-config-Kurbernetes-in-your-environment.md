@@ -103,11 +103,11 @@
 
 * If everything is good, you should be able to see following return means that your minion is ready:
 
-`NAME                 LABELS        STATUS
+`NAME                 LABELS                STATUS`
 
-Minion1.example.com   Schedulable   <none>    Ready
+`Minion1.example.com   Schedulable   <none>    Ready`
 
-Minion2.example.com   Schedulable   <none>    Ready`
+`Minion2.example.com   Schedulable   <none>    Ready`
 
 
 
